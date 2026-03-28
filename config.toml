@@ -1,4 +1,4 @@
-api_key = "enc2:c2726bfce00810ba66784a9c8d459328aa1e2f53301dc00de5018ca503327d0f4bb9871d2b79aa3982ff1c4663f14b23757efd4e67d4d110671705677e6e65666e1f054db95223c7e60665ed91374ca54c47f399b15af527a60f66d28855a0eefbc041c30aca616f23a1c73516951d40d1ddd45d1a28f6c08c2373d6bf192cbeb9eefa8fef00380ca251820194afe23abc95bb6de17c54543ea40254db7d65f5c35b763d43ea5d30d7e88d509a8f1b595a5c99ab98176bde736efd3c9a71559f"
+api_key = "enc2:a403f66a9e23778fb58b8f668665d1ed301c67cb3d9098e992bfa98add6b9872af3d69fb01a80de7f968f4729d13824c8728c0e130e35290a85fe11f69abd28f064c8dc19fa01f9ec9aca1db6f16f55a984383a750b022f7d42b5e3053fbce3f2de515787be41cc170902efb3aa14ecb40260897af973ed7251c9e31b5f729679e24527307c3f3ef019619321e5e80e329479257c639898f8e52efd5ab0ce9b0b62003bccf67e7fcfa8bc12bd9589ff0b79e565631f9d04da17d606654342d45"
 default_provider = "openai"
 default_model = "gpt-5.4-nano"
 default_temperature = 0.7
@@ -304,7 +304,7 @@ session_ttl_hours = 0
 debounce_ms = 0
 
 [channels_config.discord]
-bot_token = "enc2:762019ed346d03d594db0451a099e45e87f5cc69420fbc190800a39737e2581dad165347d0c38293e016746f66b65ff9e8b0f8a1eee656d15eec8b0397527c06f811bbc7047e21fecfff88ac0fffd81bcc0f56176d99edb7f3d250847256582d3c9f3b95"
+bot_token = "enc2:4940b75538fdb743b864c274f6fb1d68ac803560a45c2ca9149b857723d739d6d426fddbc34f201bc275bed2cbe48aa4262b7f7fc97de93efc061e5f2736f62db5e0f1e92a4c1fa5dd3986ca03b044981aa1cd39e347403fdd36e167aec4fd1e6dd386d1"
 guild_id = "1479207070778790080"
 allowed_users = ["1479204368979857438"]
 listen_to_bots = false
@@ -313,8 +313,6 @@ mention_only = false
 stream_mode = "multi_message"
 draft_update_interval_ms = 1000
 multi_message_delay_ms = 800
-
-
 
 [memory]
 backend = "sqlite"
@@ -375,7 +373,11 @@ port = 42617
 host = "127.0.0.1"
 require_pairing = true
 allow_public_bind = false
-paired_tokens = ["enc2:243006a6728cdcefd034031f82b90503d4b646ec9f0f5ad8dae6676751abbe15470fb37397602525a4246deedbc96d748314e90b760b3d4820080c1177c6a9fd7cc6b8d2d3af81a1d280e849f16faa2425c192c7dedaaeda9da78e58"]
+paired_tokens = [
+    "enc2:6ade31abb1d76990cf3095b2f27fa2d7cae7e8de0845177378092093f757d3041dbe9648d679ee6c8fd28be3daf64a43e8664d1d284203f4ea0239b3d55777b05f4ea2eeb30cb71ee92205e96750ae6077ffdf4f7940a06f873c623d",
+    "enc2:c0c1b07fba8fe2a9cb3f343420347b2d5b96703848607a4c1f83315f54ec3b99d9c8cdd0efa54b0c9f66e0b0f87094a037b9dc42757503576b0a8c3ccc4d0c59d7ad33893586c81784faea3c58d31355dffefc498d42686e69302283",
+    "enc2:adf83175303cdf2f3bc3ee9d6e35fdc0fdab0fee64a1e05f47ee3933e6deefd42b73c18a0ae631b010eae573091c654a5f437b863034da4e92cee7e9bea114d7a64921fe03572829184d482f7178d95b9b0beec493be17b4848d4ac8",
+]
 pair_rate_limit_per_minute = 10
 webhook_rate_limit_per_minute = 60
 trust_forwarded_headers = false
@@ -505,11 +507,7 @@ monthly_limit_usd = 100.0
 warn_at_percent = 80
 allow_override = false
 
-[cost.prices."google/gemini-1.5-pro"]
-input = 1.25
-output = 5.0
-
-[cost.prices."anthropic/claude-sonnet-4-20250514"]
+[cost.prices."anthropic/claude-3.5-sonnet"]
 input = 3.0
 output = 15.0
 
@@ -517,9 +515,13 @@ output = 15.0
 input = 5.0
 output = 15.0
 
-[cost.prices."anthropic/claude-3-haiku"]
-input = 0.25
-output = 1.25
+[cost.prices."google/gemini-1.5-pro"]
+input = 1.25
+output = 5.0
+
+[cost.prices."google/gemini-2.0-flash"]
+input = 0.1
+output = 0.4
 
 [cost.prices."openai/o1-preview"]
 input = 15.0
@@ -533,11 +535,11 @@ output = 0.6
 input = 15.0
 output = 75.0
 
-[cost.prices."google/gemini-2.0-flash"]
-input = 0.1
-output = 0.4
+[cost.prices."anthropic/claude-3-haiku"]
+input = 0.25
+output = 1.25
 
-[cost.prices."anthropic/claude-3.5-sonnet"]
+[cost.prices."anthropic/claude-sonnet-4-20250514"]
 input = 3.0
 output = 15.0
 
